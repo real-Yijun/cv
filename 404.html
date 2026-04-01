@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>404 | Page Not Found</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #121826;
+      --sub: #4f5768;
+      --line: #dde2ea;
+      --primary: #0a66d6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: "Noto Sans SC", "PingFang SC", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      padding: 1rem;
+    }
+
+    .card {
+      width: min(100%, 520px);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    p {
+      color: var(--sub);
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 0.7rem;
+      color: #fff;
+      background: var(--primary);
+      border-radius: 999px;
+      padding: 0.68rem 1.15rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>404</h1>
+    <p>The page you requested could not be found.</p>
+    <a href="/cv/" aria-label="Return to homepage">Return to Homepage</a>
+  </main>
+</body>
+</html>
